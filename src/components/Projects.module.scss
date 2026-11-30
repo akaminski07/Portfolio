@@ -1,0 +1,39 @@
+.projectsContainer {
+  padding-top: 6rem;
+  padding-bottom: 12rem;
+}
+
+.projectButton{
+  font-size: 2.5rem;
+  color: #696969;
+  text-decoration: none;
+
+  &:hover{
+    color: #a9a9a9;
+    cursor: pointer;
+  }
+}
+
+.active{
+  color: white !important;
+  text-decoration: underline;
+  text-decoration-color: var(--primary);
+}
+
+.imgFrame{
+  height: 250px;
+  width: 100%;
+}
+
+.projectTag{
+  background-color: var(--icon-bg);
+  color: var(--accent);
+  border: 1px solid #3B3242FF;
+  font-size: 0.8rem;
+}
+
+.projectLink{
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+}

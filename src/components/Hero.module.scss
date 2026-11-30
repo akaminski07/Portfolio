@@ -1,0 +1,22 @@
+.heroText{
+  font-size: 4rem;
+  font-weight: bold;
+
+}
+
+.heroContainer{
+  display: flex;
+  align-items: center;
+
+}
+
+.heroSocials{
+  width: 48px;
+  height: 46px;
+}
+
+@media (max-width: 992px){
+  .heroText{
+    font-size: 3.5rem;
+  }
+}
