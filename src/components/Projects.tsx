@@ -29,27 +29,26 @@ export const Projects: React.FC = () => {
                 <div className="col-lg-7">
                     <div className={`${styles.previewCard} p-4 cardStyling`}>
                         {activeProject.image && (
-                        <div className={`${styles.imgFrame} overflow-hidden`}>
-
+                        <div className={`${styles.imgFrame} overflow-hidden rounded-3`}>
                                 <img
                                     src={activeProject.image}
                                     alt={activeProject.title}
-                                    className="img-fluid w-100 rounded-3 object-fit-cover"
+                                    className="img-fluid w-100"
                                 />
-
                         </div>
                                 )}
                         {activeProject.tags && (
-                            <div className="d-flex flex-wrap gap-2 mt-2 mb-3">
+                            <div className="d-flex flex-wrap gap-2 mt-3 mb-2">
                                 {activeProject.tags.map((tag, idx) => (
                                     <span key={idx}
-                                          className={`${styles.projectTag} px-3 py-1 rounded-pill fw-semibold`}>
+                                          className={`${styles.projectTag} px-3 py-1 text-uppercase rounded-pill fw-semibold`}>
                                         {tag}
                                     </span>
                                 ))}
                             </div>
                         )}
-                        <h3 className="h2 text-light fw-bold mb-3">{activeProject.title}</h3>
+                        <h3 className="h2 mb-1 text-light fw-semibold">{activeProject.title}</h3>
+                        <p className="mb-3 text-muted">{activeProject.subtitle}</p>
                         <p className="text-muted small mb-4">{activeProject.description}</p>
                         <div className="d-flex gap-4">
                             {activeProject.link && (

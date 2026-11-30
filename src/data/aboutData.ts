@@ -51,7 +51,7 @@ export const aboutCards: AboutCard[] = [
             {id: '2', listTitle: 'Typescript', listIcon: 'fa-brands fa-typescript'},
             {id: '3', listTitle: 'Bootstrap & SCSS', listIcon: 'fa-brands fa-bootstrap'},
             {id: '4', listTitle: 'Git VCS', listIcon: 'fa-brands fa-github'},
-            {id: '5', listTitle: 'Vue.js', listIcon: 'fa-brands fa-vuejs'},
+            {id: '5', listTitle: 'Vue', listIcon: 'fa-brands fa-vuejs'},
             {id: '6', listTitle: 'Figma', listIcon: 'fa-brands fa-figma'},
             {id: '7', listTitle: 'Responsive Design', listIcon: 'fa-solid fa-pager'},
             {id: '8', listTitle: 'N8N', listIcon: 'fa-solid fa-diagram-project'},

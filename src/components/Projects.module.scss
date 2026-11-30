@@ -3,14 +3,39 @@
   padding-bottom: 12rem;
 }
 
-.projectButton{
+.projectButton {
   font-size: 2.5rem;
   color: #696969;
-  text-decoration: none;
+  cursor: pointer;
 
-  &:hover{
+  .projectTitle {
+    position: relative;
+    display: inline-block;
+    color: inherit;
+    text-decoration: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background-color: var(--primary);
+
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+  }
+
+  &:hover {
     color: #a9a9a9;
-    cursor: pointer;
+  }
+
+  &:active .projectTitle::after,
+  &.active .projectTitle::after {
+    transform: scaleX(1);
   }
 }
 
@@ -21,7 +46,7 @@
 }
 
 .imgFrame{
-  height: 250px;
+  aspect-ratio: 16/7;
   width: 100%;
 }
 
@@ -29,11 +54,12 @@
   background-color: var(--icon-bg);
   color: var(--accent);
   border: 1px solid #3B3242FF;
-  font-size: 0.8rem;
+  font-size: 0.75rem;
 }
 
 .projectLink{
-  font-weight: 600;
+  font-weight: 700;
   font-size: 0.9rem;
   text-decoration: none;
 }
+
